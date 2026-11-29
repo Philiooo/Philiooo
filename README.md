@@ -34,14 +34,12 @@ Ich freue mich darauf, neue Technologien zu lernen, spannende Projekte umzusetze
 📝 Deep-Learning-Modell zur Erkennung von Tumoren in Hirnscans mit Python, Keras und Grad-CAM.   
 🚀 https://github.com/Philiooo/brain-tumor-classification   
 
-📝 Anwendungsfelder der Business Analytics - E.ON ESG Report - Scope 3 Emissionen   
-🚀 https://github.com/Philiooo/Anwendungsfelder-der-Business-Analytics     
+📝 Unternehmensbewertung mit der DCF-Methode nach Damodaran
+🚀    
 
 📝 Betriebliche Anwendungssysteme 1 - Krankheitstage bei der Cronus AG  
 🚀 https://github.com/Philiooo/Betriebliche-Anwendungssysteme-1     
 
-📝 Automatisierte Wetter‑ETL‑Pipeline  
-🚀 https://github.com/Philiooo/weather-etl-pipeline  
 
 <br>
 
