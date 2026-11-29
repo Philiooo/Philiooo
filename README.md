@@ -1,49 +1,46 @@
-# 🚀 Philipp Eichner | Student der Wirtschaftsinformatik 
-
-<br>
+# Philipp Eichner | Wirtschaftsinformatik · Machine Learning & Datenanalyse
 
 ## 📌 About Me
-Ich studiere im 7. Semester Wirtschaftsinformatik an der TH Köln und baue derzeit aktiv meine Skills in Data Analytics und Data Science aus.
-Besonders fasziniert mich, wie man aus Daten wertvolle Insights gewinnt und damit datengetriebene Entscheidungen unterstützt.  
-<br>
-Ich sammle bereits erste praktische Erfahrungen in Projekten rund um Datenanalyse, Visualisierung und Automatisierung.
-Ich freue mich darauf, neue Technologien zu lernen, spannende Projekte umzusetzen und mich fachlich wie persönlich weiterzuentwickeln.  
+Ich studiere Wirtschaftsinformatik (B.Sc.) an der TH Köln mit Vertiefung in Machine Learning und Datenanalyse.
+Als Werkstudent bei Megabad entwickle ich produktiv eingesetzte LLM-Anwendungen – von der lokalen
+Auswertung von Kundenfeedback bis zu automatisierten Datenpipelines mit der Claude API – und arbeite
+täglich mit Python, SQL und Snowflake.
 
-<br>
-
-🚀 Was ich aktuell mache    
-- 📊 Vertiefe mein Wissen in Data Analytics, Data Science & Data Engineer  
-- 📈 Arbeite an Projekten rund um Datenanalyse & Datenvisualisierung  
-- 🛠️ Lerne Tools wie Python, SQL, Power BI besser kennen  
-
-🤝 Offen für spannende Projekte und neue Herausforderungen  
-
-<br>
+**Aktuell:**
+- 📈 Praxisprojekt: DCF-Bewertungsanwendung für alle Unternehmen des S&P 500
+- 🤖 LLM-Pipelines und Datenanalysen im Werkstudentenjob
+- 🎯 Fokus: Data Science, Data Engineering und angewandtes Machine Learning
 
 ## 🛠️ Tech Stack
-| Kategorie                | Technologien                   |
-|--------------------------|--------------------------------|
-| Programmierung           | Python, SQL                    |
-| Daten Analyse            | Power BI, Excel, Pandas        |
-| Data Science             | scikit-learn, TensorFlow, Qwen, Ollama       |  
-| Tools                    | PyCharm, DataGrip, VSCode, Windmill      |
+| Kategorie              | Technologien                                          |
+|------------------------|-------------------------------------------------------|
+| Programmierung         | Python, SQL, Git                                      |
+| Machine Learning & KI  | scikit-learn, TensorFlow/Keras, lokale LLMs (Qwen, Ollama), Claude API |
+| Daten & Visualisierung | Pandas, Plotly, Streamlit, Power BI, Excel            |
+| Datenbanken & Infra    | Snowflake, MongoDB, Docker, Windmill                  |
+| Tools                  | PyCharm, DataGrip, VS Code                            |
 
-<br>
+## 📂 Projekte
 
-## 📂 Projekte  
-📝 Deep-Learning-Modell zur Erkennung von Tumoren in Hirnscans mit Python, Keras und Grad-CAM.   
-🚀 https://github.com/Philiooo/brain-tumor-classification   
+**📈 DCF-Bewertungsanwendung für den S&P 500** (Praxisprojekt, in Arbeit)
+Webanwendung, die alle S&P-500-Unternehmen zu historischen Stichtagen nach Damodaran bewertet –
+stichtagsgenau ohne Look-ahead-Bias, mit Investment-Check, Branchenvergleich und Backtest über 4.400+ Bewertungen.
+`Python` `MongoDB` `Streamlit` `Plotly` `Docker` `pytest`
+🔗 [github.com/Philiooo/Praxisprojekt](https://github.com/Philiooo/Praxisprojekt)
 
-📝 Unternehmensbewertung mit der DCF-Methode nach Damodaran  
-🚀 https://github.com/Philiooo/Discounted-Cashflow.git   
+**💰 Unternehmensbewertung mit der DCF-Methode nach Damodaran** (WI-Projekt)
+Konzeption eines DCF-Modells mit FCFF-Pfad für Industrie- und FCFE-Pfad für Finanzunternehmen,
+exemplarisch angewendet auf Apple und JPMorgan Chase.
+🔗 [github.com/Philiooo/Discounted-Cashflow](https://github.com/Philiooo/Discounted-Cashflow)
 
-📝 Betriebliche Anwendungssysteme 1 - Krankheitstage bei der Cronus AG  
-🚀 https://github.com/Philiooo/Betriebliche-Anwendungssysteme-1     
+**🧠 CNN zur Tumorklassifikation auf MRT-Bildern** (Studienprojekt)
+Aufbau, Training und Evaluation eines Convolutional Neural Network, mit Grad-CAM zur Erklärung der Vorhersagen.
+`Python` `TensorFlow/Keras` `OpenCV` `scikit-learn`
+🔗 [github.com/Philiooo/brain-tumor-classification](https://github.com/Philiooo/brain-tumor-classification)
 
+**🏢 Krankheitstage bei der Cronus AG** (Betriebliche Anwendungssysteme 1)
+🔗 [github.com/Philiooo/Betriebliche-Anwendungssysteme-1](https://github.com/Philiooo/Betriebliche-Anwendungssysteme-1)
 
-<br>
-
-## 📫 Connect  
-🔗 LinkedIn: www.linkedin.com/in/philipp-eichner  
-📧 Email: peichner0@gmail.com
+## 📫 Kontakt
+🔗 [LinkedIn](https://www.linkedin.com/in/philipp-eichner) · 📧 peichner0@gmail.com
 
