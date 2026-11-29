@@ -3,7 +3,7 @@
 <br>
 
 ## 📌 About Me
-Ich studiere im 6. Semester Wirtschaftsinformatik an der TH Köln und baue derzeit aktiv meine Skills in Data Analytics und Data Science aus.
+Ich studiere im 7. Semester Wirtschaftsinformatik an der TH Köln und baue derzeit aktiv meine Skills in Data Analytics und Data Science aus.
 Besonders fasziniert mich, wie man aus Daten wertvolle Insights gewinnt und damit datengetriebene Entscheidungen unterstützt.  
 <br>
 Ich sammle bereits erste praktische Erfahrungen in Projekten rund um Datenanalyse, Visualisierung und Automatisierung.
