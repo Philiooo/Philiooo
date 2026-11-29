@@ -20,27 +20,29 @@ täglich mit Python, SQL und Snowflake.
 | Datenbanken & Infra    | Snowflake, MongoDB, Docker, Windmill                  |
 | Tools                  | PyCharm, DataGrip, VS Code                            |
 
-## 📂 Projekte
+## 📂 Projekte  
 
 **📈 DCF-Bewertungsanwendung für den S&P 500** (Praxisprojekt, in Arbeit)
 Webanwendung, die alle S&P-500-Unternehmen zu historischen Stichtagen nach Damodaran bewertet –
 stichtagsgenau ohne Look-ahead-Bias, mit Investment-Check, Branchenvergleich und Backtest über 4.400+ Bewertungen.
-`Python` `MongoDB` `Streamlit` `Plotly` `Docker` `pytest`
-🔗 [github.com/Philiooo/Praxisprojekt](https://github.com/Philiooo/Praxisprojekt)
+`Python` `MongoDB` `Streamlit` `Plotly` `Docker` `pytest`  
+🔗 [github.com/Philiooo/Praxisprojekt](https://github.com/Philiooo/Praxisprojekt)  
 
 **💰 Unternehmensbewertung mit der DCF-Methode nach Damodaran** (WI-Projekt)
 Konzeption eines DCF-Modells mit FCFF-Pfad für Industrie- und FCFE-Pfad für Finanzunternehmen,
-exemplarisch angewendet auf Apple und JPMorgan Chase.
-🔗 [github.com/Philiooo/Discounted-Cashflow](https://github.com/Philiooo/Discounted-Cashflow)
+exemplarisch angewendet auf Apple und JPMorgan Chase.  
+🔗 [github.com/Philiooo/Discounted-Cashflow](https://github.com/Philiooo/Discounted-Cashflow)  
 
 **🧠 CNN zur Tumorklassifikation auf MRT-Bildern** (Studienprojekt)
 Aufbau, Training und Evaluation eines Convolutional Neural Network, mit Grad-CAM zur Erklärung der Vorhersagen.
-`Python` `TensorFlow/Keras` `OpenCV` `scikit-learn`
-🔗 [github.com/Philiooo/brain-tumor-classification](https://github.com/Philiooo/brain-tumor-classification)
+`Python` `TensorFlow/Keras` `OpenCV` `scikit-learn`  
+🔗 [github.com/Philiooo/brain-tumor-classification](https://github.com/Philiooo/brain-tumor-classification)  
 
-**🏢 Krankheitstage bei der Cronus AG** (Betriebliche Anwendungssysteme 1)
-🔗 [github.com/Philiooo/Betriebliche-Anwendungssysteme-1](https://github.com/Philiooo/Betriebliche-Anwendungssysteme-1)
+**🏢 Krankheitstage bei der Cronus AG** (Betriebliche Anwendungssysteme 1)  
+🔗 [github.com/Philiooo/Betriebliche-Anwendungssysteme-1](https://github.com/Philiooo/Betriebliche-Anwendungssysteme-1)  
 
-## 📫 Kontakt
-🔗 [LinkedIn](https://www.linkedin.com/in/philipp-eichner) · 📧 peichner0@gmail.com
+<br>
+
+## 📫 Kontakt  
+🔗 [LinkedIn](https://www.linkedin.com/in/philipp-eichner) · 📧 peichner0@gmail.com  
 
