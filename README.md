@@ -25,8 +25,8 @@ Ich freue mich darauf, neue Technologien zu lernen, spannende Projekte umzusetze
 |--------------------------|--------------------------------|
 | Programmierung           | Python, SQL                    |
 | Daten Analyse            | Power BI, Excel, Pandas        |
-| Data Science             | scikit-learn, TensorFlow       |  
-| Tools                    | PyCharm, DataGrip, VSCode      |
+| Data Science             | scikit-learn, TensorFlow, Qwen, Ollama       |  
+| Tools                    | PyCharm, DataGrip, VSCode, Windmill      |
 
 <br>
 
