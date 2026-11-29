@@ -38,7 +38,7 @@ Aufbau, Training und Evaluation eines Convolutional Neural Network, mit Grad-CAM
 `Python` `TensorFlow/Keras` `OpenCV` `scikit-learn`  
 🔗 [github.com/Philiooo/brain-tumor-classification](https://github.com/Philiooo/brain-tumor-classification)  
 
-**🏢 Krankheitstage bei der Cronus AG** (Betriebliche Anwendungssysteme 1)
+**🏢 Krankheitstage bei der Cronus AG** (Betriebliche Anwendungssysteme 1)  
 `AL` `Business Central`  
 🔗 [github.com/Philiooo/Betriebliche-Anwendungssysteme-1](https://github.com/Philiooo/Betriebliche-Anwendungssysteme-1)  
 
