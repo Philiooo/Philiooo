@@ -35,7 +35,7 @@ Ich freue mich darauf, neue Technologien zu lernen, spannende Projekte umzusetze
 🚀 https://github.com/Philiooo/brain-tumor-classification   
 
 📝 Unternehmensbewertung mit der DCF-Methode nach Damodaran
-🚀    
+🚀 https://github.com/Philiooo/Discounted-Cashflow.git   
 
 📝 Betriebliche Anwendungssysteme 1 - Krankheitstage bei der Cronus AG  
 🚀 https://github.com/Philiooo/Betriebliche-Anwendungssysteme-1     
